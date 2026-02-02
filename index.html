@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahnarztpraxis Hidir Celik | Hamm</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <style>
+        h1, h2, .font-serif { font-family: 'Playfair Display', serif; }
+        body { font-family: 'Inter', sans-serif; background-color: #FAFBFC; scroll-behavior: smooth; overflow-x: hidden; }
+        .nav-blur { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(20px); }
+        .icon-box { transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1); }
+        .icon-box:hover { transform: translateY(-10px); background: white; border-color: #1e3a8a; box-shadow: 0 20px 40px rgba(0,0,0,0.03); }
+        .btn-animate { transition: all 0.3s ease; }
+        .btn-animate:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-[100] nav-blur border-b border-gray-100">
+        <div class="container mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="text-2xl tracking-[0.15em] font-light text-gray-800" data-aos="fade-right">
+                CELIK <span class="font-bold text-blue-900">DENTAL</span>
+            </div>
+            <div id="live-status" class="text-[9px] font-bold px-4 py-1.5 rounded-full border border-gray-200 uppercase tracking-[0.1em]" data-aos="fade-down">
+                </div>
+            <a href="tel:023813053518" class="bg-blue-900 text-white p-3 rounded-full btn-animate" data-aos="fade-left">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-20 px-8">
+        <div class="container mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="order-2 lg:order-1">
+                <span class="text-blue-900 text-xs font-bold tracking-[0.3em] uppercase mb-6 block" data-aos="fade-up">Premium Zahnheilkunde</span>
+                <h1 class="text-5xl md:text-7xl text-slate-900 leading-[1.1] mb-8" data-aos="fade-up" data-aos-delay="200">
+                    Zeitlose <br><i class="font-serif">Ästhetik</i> für Ihr Gesicht.
+                </h1>
+                <p class="text-gray-500 text-lg max-w-md leading-relaxed mb-10 font-light" data-aos="fade-up" data-aos-delay="400">
+                    Wir bieten moderne Zahnmedizin auf höchstem Niveau in Hamm. Erleben Sie Präzision und Fürsorge.
+                </p>
+                <div class="flex gap-4" data-aos="fade-up" data-aos-delay="600">
+                    <a href="tel:023813053518" class="bg-slate-900 text-white px-10 py-5 rounded-full font-semibold btn-animate shadow-xl text-center">Termin buchen</a>
+                    <a href="#services" class="border border-gray-200 px-10 py-5 rounded-full font-semibold btn-animate hover:bg-gray-50 text-center">Leistungen</a>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2 flex justify-center" data-aos="zoom-in" data-aos-duration="1500">
+                <div class="relative w-full max-w-lg">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80" alt="Hidir Celik Praxis" class="w-full h-[550px] object-cover rounded-[2rem] shadow-2xl transition-transform duration-700 hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-32 bg-white">
+        <div class="container mx-auto px-8">
+            <div class="text-center mb-24" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl mb-4 italic text-slate-800">Exklusive Leistungen</h2>
+                <div class="h-1 w-20 bg-blue-900 mx-auto opacity-20"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="icon-box p-12 rounded-[2.5rem] border border-gray-100 bg-gray-50/30 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-8 text-blue-900">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Implantologie</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed font-light">Langlebiger Zahnersatz durch modernste Implantat-Technologie.</p>
+                </div>
+
+                <div class="icon-box p-12 rounded-[2.5rem] border border-gray-100 bg-gray-50/30 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-8 text-blue-900">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Bleaching</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed font-light">Schonende Aufhellung für Ihr strahlendstes Lächeln.</p>
+                </div>
+
+                <div class="icon-box p-12 rounded-[2.5rem] border border-gray-100 bg-gray-50/30 text-center" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-8 text-blue-900">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Prophylaxe</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed font-light">Professionelle Vorsorge für dauerhafte Zahngesundheit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-white border-t border-gray-100 py-20 px-8" data-aos="fade-up">
+        <div class="container mx-auto grid md:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <h4 class="text-blue-900 font-bold italic text-lg">Zahnarztpraxis Hidir Celik</h4>
+                <p class="text-gray-500 text-sm font-light leading-relaxed">
+                    Weststraße 8,<br>
+                    59065 Hamm
+                </p>
+                <p class="text-blue-900 font-semibold text-sm">Tel: 02381 3053518</p>
+            </div>
+            <div class="md:col-span-2 grid grid-cols-2 md:grid-cols-3 gap-8 text-[10px] uppercase tracking-widest font-bold text-slate-800">
+                <div class="space-y-3">
+                    <p class="text-gray-400">Mo: 08:00 - 18:00</p>
+                    <p class="text-gray-400">Di: 08:00 - 18:00</p>
+                </div>
+                <div class="space-y-3">
+                    <p class="text-gray-400">Mi: 08:00 - 13:00</p>
+                    <p class="text-gray-400">Do: 08:00 - 18:00</p>
+                </div>
+                <div class="space-y-3">
+                    <p class="text-gray-400">Fr: 08:00 - 16:00</p>
+                    <p class="text-red-400">Sa-So: Geschlossen</p>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto mt-16 pt-8 border-t border-gray-50 text-center">
+            <p class="text-[9px] text-gray-300 uppercase tracking-widest">© 2026 Zahnarztpraxis Hidir Celik. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        $(document).ready(function() {
+            AOS.init({ duration: 1000, once: true, offset: 50 });
+
+            const hours = {
+                1: [[8, 12], [14, 18]], 2: [[8, 12], [14, 18]], 3: [[8, 13]],
+                4: [[8, 12], [14, 18]], 5: [[8, 16]], 6: [], 0: []
+            };
+
+            function updateStatus() {
+                const now = new Date();
+                const day = now.getDay();
+                const time = now.getHours() + now.getMinutes()/60;
+                let open = false;
+
+                if (hours[day]) {
+                    hours[day].forEach(slot => {
+                        if (time >= slot[0] && time < slot[1]) open = true;
+                    });
+                }
+
+                const statusEl = $('#live-status');
+                if (open) {
+                    statusEl.html('<span class="inline-block w-1.5 h-1.5 bg-green-500 rounded-full mr-2"></span> Geöffnet')
+                            .addClass('text-green-600 bg-green-50 border-green-100').removeClass('text-red-500 bg-red-50');
+                } else {
+                    statusEl.html('<span class="inline-block w-1.5 h-1.5 bg-red-400 rounded-full mr-2"></span> Geschlossen')
+                            .addClass('text-red-500 bg-red-50 border-red-100').removeClass('text-green-600 bg-green-50');
+                }
+            }
+
+            updateStatus();
+            setInterval(updateStatus, 30000);
+        });
+    </script>
+</body>
+</html>
